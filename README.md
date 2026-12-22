@@ -56,6 +56,7 @@ pip install opencv-python
 ```
 
 Traffic video download from https://www.youtube.com/watch?v=UUWeNSbVwCQ
+
 yt-dlp https://www.youtube.com/watch?v=UUWeNSbVwCQ -o /tmp/traffic.webm
 
 The scripts force CPU inference with `CPUExecutionProvider`. If you prefer GPU inference, install `fast-alpr[onnx-gpu]` and adjust the provider settings in the scripts.
@@ -137,7 +138,7 @@ sudo chmod 666 /dev/video10
 Or add your user to the video group (requires logout/login):
 
 ```bash
-sudo usermod -aG video tun
+sudo usermod -aG video username
 ```
 
 Feed the video into the virtual camera device — run this in a separate terminal and keep it running:
