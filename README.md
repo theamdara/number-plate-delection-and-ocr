@@ -55,6 +55,9 @@ pip install "fast-alpr[onnx]" kiri-ocr pillow
 pip install opencv-python
 ```
 
+Traffic video download from https://www.youtube.com/watch?v=UUWeNSbVwCQ
+yt-dlp https://www.youtube.com/watch?v=UUWeNSbVwCQ -o /tmp/traffic.webm
+
 The scripts force CPU inference with `CPUExecutionProvider`. If you prefer GPU inference, install `fast-alpr[onnx-gpu]` and adjust the provider settings in the scripts.
 
 First runs may download detector/OCR models from Hugging Face and cache them locally. CPU inference can be slower than real-time on long videos; use `--step N` to process fewer frames.
